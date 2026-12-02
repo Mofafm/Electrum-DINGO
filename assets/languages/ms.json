@@ -250,5 +250,7 @@
   "Connect one unlocked Ledger over USB and open the Dogecoin app on it.": "Sambungkan satu Ledger yang tidak berkunci melalui USB dan buka apl Dogecoin padanya.",
   "Open the Dogecoin app on your Ledger.": "Buka apl Dogecoin pada Ledger anda.",
   "The device address does not match the exported key.": "Alamat peranti tidak sepadan dengan kunci yang dieksport.",
-  "The connected Ledger belongs to another wallet.": "Ledger yang disambungkan adalah milik dompet lain."
+  "The connected Ledger belongs to another wallet.": "Ledger yang disambungkan adalah milik dompet lain.",
+  "New version: {version}": "Versi baharu: {version}",
+  "Frozen": "Dibekukan"
 }

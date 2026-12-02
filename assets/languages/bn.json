@@ -250,5 +250,7 @@
   "Connect one unlocked Ledger over USB and open the Dogecoin app on it.": "USB এর মাধ্যমে একটি আনলক করা Ledger কানেক্ট করুন এবং এতে Dogecoin অ্যাপ খুলুন।",
   "Open the Dogecoin app on your Ledger.": "আপনার Ledger -এ Dogecoin অ্যাপটি খুলুন।",
   "The device address does not match the exported key.": "ডিভাইসের ঠিকানা এক্সপোর্ট করা কী এর সাথে মেলে না।",
-  "The connected Ledger belongs to another wallet.": "সংযুক্ত Ledger অন্য ওয়ালেটের অন্তর্গত।"
+  "The connected Ledger belongs to another wallet.": "সংযুক্ত Ledger অন্য ওয়ালেটের অন্তর্গত।",
+  "New version: {version}": "নতুন সংস্করণ: {version}",
+  "Frozen": "ফ্রিজ করা"
 }

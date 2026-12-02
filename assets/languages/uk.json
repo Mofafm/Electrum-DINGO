@@ -250,5 +250,7 @@
   "Connect one unlocked Ledger over USB and open the Dogecoin app on it.": "Підключіть один розблокований Ledger через USB і відкрийте на ньому програму Dogecoin.",
   "Open the Dogecoin app on your Ledger.": "Відкрийте програму Dogecoin на своєму Ledger.",
   "The device address does not match the exported key.": "Адреса пристрою не збігається з експортованим ключем.",
-  "The connected Ledger belongs to another wallet.": "Підключений Ledger належить іншому гаманцю."
+  "The connected Ledger belongs to another wallet.": "Підключений Ledger належить іншому гаманцю.",
+  "New version: {version}": "Нова версія: {version}",
+  "Frozen": "Заморожено"
 }

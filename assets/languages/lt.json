@@ -250,5 +250,7 @@
   "Connect one unlocked Ledger over USB and open the Dogecoin app on it.": "Prijunkite vieną atrakintą Ledger per USB ir atidarykite jame Dogecoin programėlę.",
   "Open the Dogecoin app on your Ledger.": "Savo Ledger atidarykite programą Dogecoin.",
   "The device address does not match the exported key.": "Įrenginio adresas nesutampa su eksportuotu raktu.",
-  "The connected Ledger belongs to another wallet.": "Prijungtas Ledger priklauso kitai piniginei."
+  "The connected Ledger belongs to another wallet.": "Prijungtas Ledger priklauso kitai piniginei.",
+  "New version: {version}": "Nauja versija: {version}",
+  "Frozen": "Užšaldyta"
 }

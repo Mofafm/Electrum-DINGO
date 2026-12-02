@@ -250,5 +250,7 @@
   "Connect one unlocked Ledger over USB and open the Dogecoin app on it.": "USB மூலம் திறக்கப்பட்ட Ledger ஒன்றை இணைத்து, அதில் Dogecoin பயன்பாட்டைத் திறக்கவும்.",
   "Open the Dogecoin app on your Ledger.": "உங்கள் Ledger இல் Dogecoin பயன்பாட்டைத் திறக்கவும்.",
   "The device address does not match the exported key.": "சாதன முகவரி ஏற்றுமதி செய்யப்பட்ட விசையுடன் பொருந்தவில்லை.",
-  "The connected Ledger belongs to another wallet.": "இணைக்கப்பட்ட Ledger மற்றொரு பணப்பையைச் சேர்ந்தது."
+  "The connected Ledger belongs to another wallet.": "இணைக்கப்பட்ட Ledger மற்றொரு பணப்பையைச் சேர்ந்தது.",
+  "New version: {version}": "புதிய பதிப்பு: {version}",
+  "Frozen": "முடக்கப்பட்டது"
 }

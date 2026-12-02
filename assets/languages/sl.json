@@ -250,5 +250,7 @@
   "Connect one unlocked Ledger over USB and open the Dogecoin app on it.": "Povežite en odklenjen Ledger prek USB-ja in na njem odprite aplikacijo Dogecoin.",
   "Open the Dogecoin app on your Ledger.": "Odprite aplikacijo Dogecoin na vašem Ledger.",
   "The device address does not match the exported key.": "Naslov naprave se ne ujema z izvoženim ključem.",
-  "The connected Ledger belongs to another wallet.": "Povezani Ledger pripada drugi denarnici."
+  "The connected Ledger belongs to another wallet.": "Povezani Ledger pripada drugi denarnici.",
+  "New version: {version}": "Nova različica: {version}",
+  "Frozen": "Zamrznjeno"
 }

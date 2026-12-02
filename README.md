@@ -4,16 +4,20 @@ Electrum-DINGO is an independent Windows desktop wallet for Dingocoin (DINGO) ma
 
 ## Windows downloads
 
-Both Windows packages are in the versioned release directory.
+Download the Windows packages from the [latest GitHub release](https://github.com/AltForger/Electrum-DINGO/releases/latest).
 
 - **Setup** installs the wallet for the current Windows user. Wallet data lives in `%LOCALAPPDATA%\Electrum-DINGO`.
 - **Portable** runs directly from a writable folder. Keep the executable beside its existing `Electrum-DINGO-data` folder when updating.
 
 The Windows x64 downloads are unsigned.
 
+Since 0.1.1, opening a wallet checks GitHub for a newer stable release. A button above the tabs opens that release in your browser. The check repeats every six hours while the wallet is open, or after one hour if GitHub is unavailable. Installation remains manual.
+
 Create a wallet or restore an existing one in the startup wizard. Back up the recovery information for your wallet type before receiving funds. Use **Network** to inspect or select an Electrum server.
 
 ## Wallet interface
+
+To freeze a specific unspent output, enable **View → Coins** and tick **Frozen** on its row. Clear the checkbox to spend it again. Frozen DINGO remains in the displayed balance. Payments and **Max** use only unfrozen outputs. Freeze selections are stored in the encrypted wallet file and its backups; restoring only the seed starts with no frozen outputs.
 
 The wallet follows the Windows display-language preference at startup. It uses the first supported language in that list and falls back to English. The interface includes 57 languages and regional or script variants. Translations are bundled with the application and work offline. The screenshots below show the English interface.
 

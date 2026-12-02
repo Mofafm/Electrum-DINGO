@@ -250,5 +250,7 @@
   "Connect one unlocked Ledger over USB and open the Dogecoin app on it.": "חבר אחד Ledger לא נעול דרך USB ופתח את האפליקציה Dogecoin עליו.",
   "Open the Dogecoin app on your Ledger.": "פתח את האפליקציה Dogecoin ב- Ledger שלך.",
   "The device address does not match the exported key.": "כתובת המכשיר אינה תואמת למפתח המיוצא.",
-  "The connected Ledger belongs to another wallet.": "ה- Ledger המחובר שייך לארנק אחר."
+  "The connected Ledger belongs to another wallet.": "ה- Ledger המחובר שייך לארנק אחר.",
+  "New version: {version}": "גרסה חדשה: {version}",
+  "Frozen": "מוקפא"
 }

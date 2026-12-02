@@ -250,5 +250,7 @@
   "Connect one unlocked Ledger over USB and open the Dogecoin app on it.": "透過 USB 連接一台已解鎖的 Ledger ，然後開啟其上的 Dogecoin 應用程式。",
   "Open the Dogecoin app on your Ledger.": "在 Ledger 上開啟 Dogecoin 應用程式。",
   "The device address does not match the exported key.": "設備位址與導出的密鑰不符。",
-  "The connected Ledger belongs to another wallet.": "連接的 Ledger 屬於另一個錢包。"
+  "The connected Ledger belongs to another wallet.": "連接的 Ledger 屬於另一個錢包。",
+  "New version: {version}": "新版本：{version}",
+  "Frozen": "已凍結"
 }

@@ -250,5 +250,7 @@
   "Connect one unlocked Ledger over USB and open the Dogecoin app on it.": "یک Ledger قفل نشده را از طریق USB وصل کنید و برنامه Dogecoin را روی آن باز کنید.",
   "Open the Dogecoin app on your Ledger.": "برنامه Dogecoin را در Ledger خود باز کنید.",
   "The device address does not match the exported key.": "آدرس دستگاه با کلید صادر شده مطابقت ندارد.",
-  "The connected Ledger belongs to another wallet.": "Ledger متصل به کیف پول دیگری تعلق دارد."
+  "The connected Ledger belongs to another wallet.": "Ledger متصل به کیف پول دیگری تعلق دارد.",
+  "New version: {version}": "نسخهٔ جدید: {version}",
+  "Frozen": "مسدودشده"
 }

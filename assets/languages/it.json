@@ -250,5 +250,7 @@
   "Connect one unlocked Ledger over USB and open the Dogecoin app on it.": "Collega uno Ledger sbloccato tramite USB e apri l'app Dogecoin su di esso.",
   "Open the Dogecoin app on your Ledger.": "Apri l'app Dogecoin sul tuo Ledger.",
   "The device address does not match the exported key.": "L'indirizzo del dispositivo non corrisponde alla chiave esportata.",
-  "The connected Ledger belongs to another wallet.": "Lo Ledger connesso appartiene a un altro portafoglio."
+  "The connected Ledger belongs to another wallet.": "Lo Ledger connesso appartiene a un altro portafoglio.",
+  "New version: {version}": "Nuova versione: {version}",
+  "Frozen": "Congelata"
 }

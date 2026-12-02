@@ -250,5 +250,7 @@
   "Connect one unlocked Ledger over USB and open the Dogecoin app on it.": "Liitä yksi lukitsematon Ledger USB:n kautta ja avaa Dogecoin-sovellus siinä.",
   "Open the Dogecoin app on your Ledger.": "Avaa Dogecoin-sovellus Ledger:ssä.",
   "The device address does not match the exported key.": "Laitteen osoite ei vastaa vietyä avainta.",
-  "The connected Ledger belongs to another wallet.": "Yhdistetty Ledger kuuluu toiseen lompakkoon."
+  "The connected Ledger belongs to another wallet.": "Yhdistetty Ledger kuuluu toiseen lompakkoon.",
+  "New version: {version}": "Uusi versio: {version}",
+  "Frozen": "Jäädytetty"
 }

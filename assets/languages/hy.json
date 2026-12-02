@@ -250,5 +250,7 @@
   "Connect one unlocked Ledger over USB and open the Dogecoin app on it.": "Միացրեք մեկ ապակողպված Ledger USB-ի միջոցով և բացեք Dogecoin հավելվածը դրա վրա:",
   "Open the Dogecoin app on your Ledger.": "Բացեք Dogecoin հավելվածը ձեր Ledger -ում:",
   "The device address does not match the exported key.": "Սարքի հասցեն չի համապատասխանում արտահանված բանալիին:",
-  "The connected Ledger belongs to another wallet.": "Միացված Ledger -ը պատկանում է մեկ այլ դրամապանակի:"
+  "The connected Ledger belongs to another wallet.": "Միացված Ledger -ը պատկանում է մեկ այլ դրամապանակի:",
+  "New version: {version}": "Նոր տարբերակ: {version}",
+  "Frozen": "Սառեցված"
 }

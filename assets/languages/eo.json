@@ -250,5 +250,7 @@
   "Connect one unlocked Ledger over USB and open the Dogecoin app on it.": "Konektu unu malŝlositan Ledger per USB kaj malfermu la apon Dogecoin sur ĝi.",
   "Open the Dogecoin app on your Ledger.": "Malfermu la apon Dogecoin sur via Ledger.",
   "The device address does not match the exported key.": "La aparato-adreso ne kongruas kun la eksportita ŝlosilo.",
-  "The connected Ledger belongs to another wallet.": "La konektita Ledger apartenas al alia monujo."
+  "The connected Ledger belongs to another wallet.": "La konektita Ledger apartenas al alia monujo.",
+  "New version: {version}": "Nova versio: {version}",
+  "Frozen": "Frostigita"
 }

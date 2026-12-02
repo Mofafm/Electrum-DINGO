@@ -250,5 +250,7 @@
   "Connect one unlocked Ledger over USB and open the Dogecoin app on it.": "Připojte jeden odemčený Ledger přes USB a otevřete na něm aplikaci Dogecoin.",
   "Open the Dogecoin app on your Ledger.": "Otevřete na svém Ledger aplikaci Dogecoin.",
   "The device address does not match the exported key.": "Adresa zařízení neodpovídá exportovanému klíči.",
-  "The connected Ledger belongs to another wallet.": "Připojená Ledger patří do jiné peněženky."
+  "The connected Ledger belongs to another wallet.": "Připojená Ledger patří do jiné peněženky.",
+  "New version: {version}": "Nová verze: {version}",
+  "Frozen": "Zmrazeno"
 }

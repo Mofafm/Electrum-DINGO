@@ -250,5 +250,7 @@
   "Connect one unlocked Ledger over USB and open the Dogecoin app on it.": "Бир кулпусу ачылган Ledger ти USB аркылуу туташтырыңыз жана андагы Dogecoin колдонмосун ачыңыз.",
   "Open the Dogecoin app on your Ledger.": "Ledger түзмөгүңүздө Dogecoin колдонмосун ачыңыз.",
   "The device address does not match the exported key.": "Түзмөктүн дареги экспорттолгон ачкычка дал келбейт.",
-  "The connected Ledger belongs to another wallet.": "Туташкан Ledger башка капчыкка таандык."
+  "The connected Ledger belongs to another wallet.": "Туташкан Ledger башка капчыкка таандык.",
+  "New version: {version}": "Жаңы версия: {version}",
+  "Frozen": "Тоңдурулган"
 }
